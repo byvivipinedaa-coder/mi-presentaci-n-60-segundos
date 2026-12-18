@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/"
+  to = "/MA_04_mi_presentacion_de_60_segundos.html"
+  status = 200
